@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home</title>
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      max-width: 400px;
+      text-align: center;
+    }
+    .btn-primary {
+      width: 100%;
+      margin: 10px 0;
+      font-weight: 600;
+      font-size: 1.1rem;
+      padding: 12px 0;
+      border-radius: 50px;
+      transition: background-color 0.3s ease;
+    }
+    .btn-primary:hover {
+      background-color: #fff;
+      color: #764ba2;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-weight: 700;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Welcome to User Management</h1>
+    <a href="/users" class="btn btn-primary">Lihat Daftar Pengguna</a>
+    <a href="/products" class="btn btn-primary">Lihat Daftar Produk</a>
+  </div>
+
+  <!-- Bootstrap JS dan dependencies -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
